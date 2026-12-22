@@ -1,19 +1,21 @@
 {
-    "name": "rulers",
-    "main": "./src/index",
-    "version": "2.0.0",
-    "type": "commonjs",
-    "description": "Displays vertical ruler lines at configurable column positions in the Markdown editor.",
-    "keywords": [],
-    "repository": "https://github.com/Keisir/inkdrop-rulers",
-    "license": "MIT",
-    "scripts": {
-        "format": "prettier --ignore-path .gitignore --write ."
-    },
-    "engines": {
-        "inkdrop": "^6.x"
-    },
-    "devDependencies": {
-        "prettier": "^3.0.2"
-    }
+  "name": "rulers",
+  "version": "2.0.0",
+  "description": "Displays vertical ruler lines at configurable column positions in the Markdown editor.",
+  "keywords": [],
+  "license": "MIT",
+  "repository": "https://github.com/Keisir/inkdrop-rulers",
+  "type": "commonjs",
+  "main": "./src/index",
+  "scripts": {
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "0.82.0"
+  },
+  "engines": {
+    "inkdrop": "^6.x"
+  },
+  "packageManager": "pnpm@12.26.0"
 }
