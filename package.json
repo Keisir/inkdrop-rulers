@@ -1,6 +1,6 @@
 {
   "name": "rulers",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Displays vertical ruler lines at configurable column positions in the Markdown editor.",
   "keywords": [],
   "license": "MIT",
