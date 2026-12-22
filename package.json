@@ -5,17 +5,51 @@
   "keywords": [],
   "license": "MIT",
   "repository": "https://github.com/Keisir/inkdrop-rulers",
+  "files": [
+    "lib"
+  ],
   "type": "commonjs",
-  "main": "./src/index",
+  "main": "./lib/index",
   "scripts": {
+    "dev": "tsdown --watch",
+    "build": "tsdown",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
     "format": "oxfmt",
-    "format:check": "oxfmt --check"
+    "format:check": "oxfmt --check",
+    "prepublishOnly": "pnpm run lint && pnpm run build"
   },
   "devDependencies": {
-    "oxfmt": "0.82.0"
+    "@codemirror/view": "^6.44.3",
+    "@inkdropapp/types": "^0.3.0",
+    "@types/event-kit": "^2.4.4",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "tsdown": "^0.23.1",
+    "typescript": "^7.0.2"
   },
   "engines": {
     "inkdrop": "^6.x"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.26.0",
+  "configSchema": {
+    "columns": {
+      "title": "Columns",
+      "description": "A comma separated list of columns where rulers should be displayed.",
+      "type": "string",
+      "default": "80"
+    },
+    "colors": {
+      "title": "Colors",
+      "description": "A comma separated list of colors in hex format for rulers. If no color is specified, the color is based on the current theme.",
+      "type": "string",
+      "default": ""
+    },
+    "lineStyles": {
+      "title": "Line Styles",
+      "description": "A comma separated list of styles for rulers. Options are 'solid', 'dashed' or 'dotted'",
+      "type": "string",
+      "default": "solid"
+    }
+  }
 }
